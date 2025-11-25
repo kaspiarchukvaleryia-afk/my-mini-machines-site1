@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Каталог — ТехАренда Мини</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-row">
+    <div class="brand">ИП «ТехАренда Мини»</div>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="booking.html">Бронирование</a>
+    </nav>
+    <button class="call-btn" onclick="openCallModal()">Заказать звонок</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 style="margin-top:22px">Полный каталог техники</h1>
+
+  <div class="filter" style="margin-bottom:6px">
+    <button class="filter-btn active" data-filter="all">Все</button>
+    <button class="filter-btn" data-filter="excavator">Мини-экскаваторы</button>
+    <button class="filter-btn" data-filter="tractor">Мини-тракторы</button>
+  </div>
+
+  <div class="catalog-grid">
+    <div class="card excavator">
+      <img src="img/exc1_1.jpg" alt="">
+      <div class="card-info">
+        <h3>Case CX18B</h3>
+        <p class="muted">2016 • 1.7 т</p>
+        <div class="tile-actions">
+          <a class="btn" href="excavator-mini-1.html">Подробнее</a>
+          <a class="btn outline" href="booking.html">Забронировать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card excavator">
+      <img src="img/exc2_1.jpg" alt="">
+      <div class="card-info">
+        <h3>Kato HD 35</h3>
+        <p class="muted">2018 • 3.8 т</p>
+        <div class="tile-actions">
+          <a class="btn" href="excavator-mini-2.html">Подробнее</a>
+          <a class="btn outline" href="booking.html">Забронировать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card excavator">
+      <img src="img/exc3_1.jpg" alt="">
+      <div class="card-info">
+        <h3>Kubota KX019-4</h3>
+        <p class="muted">2014 • 1.85 т</p>
+        <div class="tile-actions">
+          <a class="btn" href="excavator-mini-3.html">Подробнее</a>
+          <a class="btn outline" href="booking.html">Забронировать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card tractor">
+      <img src="img/tr1_1.jpg" alt="">
+      <div class="card-info">
+        <h3>Kubota GT5</h3>
+        <p class="muted">2015 • 23 л.с.</p>
+        <div class="tile-actions">
+          <a class="btn" href="tractor-mini-1.html">Подробнее</a>
+          <a class="btn outline" href="booking.html">Забронировать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card tractor">
+      <img src="img/tr2_1.jpg" alt="">
+      <div class="card-info">
+        <h3>Русич Т-30</h3>
+        <p class="muted">2025 • 24 л.с.</p>
+        <div class="tile-actions">
+          <a class="btn" href="tractor-mini-2.html">Подробнее</a>
+          <a class="btn outline" href="booking.html">Забронировать</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap" style="padding:24px 0;text-align:center;color:var(--muted)">© 2025 ИП «ТехАренда Мини»</div>
+</footer>
+
+<!-- Modal -->
+<div id="callModal" class="modal">
+  <div class="modal-inner">
+    <button class="modal-close" onclick="closeCallModal()">×</button>
+    <h3>Заказать звонок</h3>
+    <input id="call_name" placeholder="Ваше имя" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef6;margin:8px 0">
+    <input id="call_phone" placeholder="+7 ___ ___-__-__" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef6;margin:8px 0">
+    <div style="text-align:right;margin-top:8px">
+      <button class="btn" onclick="submitCallRequest()">Отправить</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

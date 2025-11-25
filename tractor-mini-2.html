@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Русич Т-30 — аренда</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header"><div class="wrap header-row"><div class="brand">ТехАренда Мини</div><nav class="main-nav"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a></nav><button class="call-btn" onclick="openCallModal()">Заказать звонок</button></div></header>
+
+<main class="wrap item-page">
+  <button class="back-btn" onclick="goBack()">← Назад</button>
+
+  <div class="gallery">
+    <img src="img/tr2_1.jpg" class="active" alt="">
+    <img src="img/tr2_2.jpg" alt="">
+    <img src="img/tr2_3.jpg" alt="">
+    <img src="img/tr2_4.jpg" alt="">
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+
+  <div class="item-info">
+    <h1>Русич Т-30 (2025)</h1>
+    <p>Мини-трактор 24 л.с. для сельхозработ, уборки, перевозки и обработки почвы.</p>
+    <h3>Характеристики</h3>
+    <ul><li>24 л.с.</li><li>Коробка: 6+2</li><li>Привод: 4×4</li></ul>
+
+    <div class="reserve-box">
+      <h3>Забронировать Русич Т-30</h3>
+      <input id="name" placeholder="Ваше имя">
+      <input id="phone" placeholder="Телефон">
+      <input id="date" type="date">
+      <select id="time"><option>08:00</option><option>10:00</option></select>
+      <div style="text-align:right"><button class="btn" onclick="sendBooking('Русич Т-30')">Отправить заявку</button></div>
+    </div>
+  </div>
+</main>
+
+<div id="callModal" class="modal"><div class="modal-inner"><button class="modal-close" onclick="closeCallModal()">×</button><h3>Заказать звонок</h3><input id="call_name" placeholder="Ваше имя"><input id="call_phone" placeholder="+7 ___ ___-__-__"><div style="text-align:right;margin-top:8px"><button class="btn" onclick="submitCallRequest()">Отправить</button></div></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

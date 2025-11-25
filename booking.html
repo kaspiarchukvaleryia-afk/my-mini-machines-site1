@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Бронирование — ТехАренда Мини</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-row">
+    <div class="brand">ИП «ТехАренда Мини»</div>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+    </nav>
+    <button class="call-btn" onclick="openCallModal()">Заказать звонок</button>
+  </div>
+</header>
+
+<main class="wrap" style="padding:30px 0">
+  <h1>Бронирование техники</h1>
+
+  <div style="max-width:680px;margin:16px auto;background:#fff;padding:20px;border-radius:14px;box-shadow:var(--shadow)">
+    <label style="font-weight:700">Выберите технику</label>
+    <select id="machine" style="width:100%;padding:12px;border-radius:10px;margin:8px 0;border:1px solid #e6eef6">
+      <option value="">-- Выберите машину --</option>
+      <option>Case CX18B</option>
+      <option>Kato HD 35</option>
+      <option>Kubota KX019-4</option>
+      <option>Kubota GT5</option>
+      <option>Русич Т-30</option>
+    </select>
+
+    <input id="booking_name" placeholder="Имя" style="width:100%;padding:12px;border-radius:10px;margin:8px 0;border:1px solid #e6eef6">
+    <input id="booking_phone" placeholder="Телефон" style="width:100%;padding:12px;border-radius:10px;margin:8px 0;border:1px solid #e6eef6">
+    <input id="date" type="date" style="width:100%;padding:12px;border-radius:10px;margin:8px 0;border:1px solid #e6eef6">
+    <select id="time" style="width:100%;padding:12px;border-radius:10px;margin:8px 0;border:1px solid #e6eef6">
+      <option>08:00</option><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option>
+    </select>
+
+    <div style="text-align:right;margin-top:10px">
+      <button class="btn" onclick="sendBooking()">Отправить заявку</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap" style="padding:24px 0;text-align:center;color:var(--muted)">© 2025 ИП «ТехАренда Мини»</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

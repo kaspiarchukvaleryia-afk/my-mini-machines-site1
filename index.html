@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>ИП «ТехАренда Мини» — аренда мини-экскаваторов</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-row">
+    <div class="brand">ИП «ТехАренда Мини»</div>
+    <nav class="main-nav">
+      <a href="#about">О компании</a>
+      <a href="#catalog-short">Каталог</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="call-btn" onclick="openCallModal()">Заказать звонок</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+<!-- ABOUT — современный стиль 2025 -->
+<section class="about2025 fadein" id="about">
+    <div class="about-container">
+        <h2 class="about-title">ИП «ТехАренда Мини»</h2>
+
+        <p class="about-subtitle">
+            Аренда мини-экскаваторов и мини-тракторов для любых строительных и земельных задач.
+            Современная техника. Прозрачные условия. Надёжность в каждой работе.
+        </p>
+
+        <div class="about-grid">
+            <div class="about-item">
+                <img src="icons/trust.svg" alt="trust">
+                <h3>Надёжность</h3>
+                <p>Только проверенная техника в идеальном рабочем состоянии.</p>
+            </div>
+
+            <div class="about-item">
+                <img src="icons/support.svg" alt="support">
+                <h3>Честные цены</h3>
+                <p>Без скрытых платежей. Понятные условия для каждого клиента.</p>
+            </div>
+
+            <div class="about-item">
+                <img src="icons/experience.svg" alt="experience">
+                <h3>Опыт</h3>
+                <p>Большой стаж в сфере аренды и земляных работ.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <h1>Аренда мини-экскаваторов и мини-тракторов</h1>
+    <p>Компактная, манёвренная и экономичная техника для работ в стеснённых условиях — траншеи, прокладка коммуникаций, благоустройство и многое другое.</p>
+    <div class="hero-actions">
+      <a class="primary-btn" href="#catalog-short">Посмотреть каталог</a>
+      <a class="secondary-btn" href="catalog.html">Открыть полный каталог</a>
+    </div>
+  </section>
+
+  <section id="about" class="about-box">
+    <h2>ИП «ТехАренда Мини»</h2>
+    <p>ИП «ТехАренда Мини» — аренда мини-экскаваторов и мини-тракторов для любых земельных и строительных задач.
+      В наличии компактная, манёвренная и экономичная техника, идеально подходящая для работы на ограниченных участках.
+      Прозрачные условия аренды и технически исправная техника — всё, что нужно для эффективного выполнения задач.</p>
+  </section>
+
+  <section id="catalog-short">
+    <h2 style="margin-top:26px">Каталог техники</h2>
+
+    <div class="tiles-grid">
+      <!-- 1 -->
+      <article class="tile">
+        <div class="tile-image"><img src="img/exc1_1.jpg" alt="Case CX18B"></div>
+        <div class="tile-body">
+          <h3>Case CX18B</h3>
+          <p class="muted">Мини-экскаватор — 2016 • 1.7 т</p>
+          <div class="tile-actions">
+            <a class="btn" href="excavator-mini-1.html">Подробнее</a>
+            <a class="btn outline" href="booking.html">Забронировать</a>
+          </div>
+        </div>
+      </article>
+      <!-- 2 -->
+      <article class="tile">
+        <div class="tile-image"><img src="img/exc2_1.jpg" alt="Kato HD 35"></div>
+        <div class="tile-body">
+          <h3>Kato HD 35</h3>
+          <p class="muted">Мини-экскаватор — 2018 • 3.8 т</p>
+          <div class="tile-actions">
+            <a class="btn" href="excavator-mini-2.html">Подробнее</a>
+            <a class="btn outline" href="booking.html">Забронировать</a>
+          </div>
+        </div>
+      </article>
+      <!-- 3 -->
+      <article class="tile">
+        <div class="tile-image"><img src="img/exc3_1.jpg" alt="Kubota KX019-4"></div>
+        <div class="tile-body">
+          <h3>Kubota KX019-4</h3>
+          <p class="muted">Мини-экскаватор — 2014 • 1.85 т</p>
+          <div class="tile-actions">
+            <a class="btn" href="excavator-mini-3.html">Подробнее</a>
+            <a class="btn outline" href="booking.html">Забронировать</a>
+          </div>
+        </div>
+      </article>
+      <!-- 4 -->
+      <article class="tile">
+        <div class="tile-image"><img src="img/tr1_1.jpg" alt="Kubota GT5"></div>
+        <div class="tile-body">
+          <h3>Kubota GT5</h3>
+          <p class="muted">Мини-трактор — 2015 • 23 л.с.</p>
+          <div class="tile-actions">
+            <a class="btn" href="tractor-mini-1.html">Подробнее</a>
+            <a class="btn outline" href="booking.html">Забронировать</a>
+          </div>
+        </div>
+      </article>
+      <!-- 5 -->
+      <article class="tile">
+        <div class="tile-image"><img src="img/tr2_1.jpg" alt="Русич Т-30"></div>
+        <div class="tile-body">
+          <h3>Русич Т-30</h3>
+          <p class="muted">Мини-трактор — 2025 • 24 л.с.</p>
+          <div class="tile-actions">
+            <a class="btn" href="tractor-mini-2.html">Подробнее</a>
+            <a class="btn outline" href="booking.html">Забронировать</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:12px">
+      <a class="secondary-btn" href="catalog.html">Перейти в полный каталог</a>
+    </div>
+  </section>
+
+  <section id="contacts" class="contacts">
+    <h3>Контакты</h3>
+    <p>Телефон: <strong>+7 (999) 000-00-00</strong></p>
+    <p>Email: info@teharenda-mini.ru</p>
+  </section>
+</main>
+
+<!-- Modal call -->
+<div id="callModal" class="modal">
+  <div class="modal-inner">
+    <button class="modal-close" onclick="closeCallModal()">×</button>
+    <h3>Заказать звонок</h3>
+    <input id="call_name" placeholder="Ваше имя" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef6;margin:8px 0">
+    <input id="call_phone" placeholder="+7 ___ ___-__-__" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef6;margin:8px 0">
+    <div style="text-align:right;margin-top:8px">
+      <button class="btn" onclick="submitCallRequest()">Отправить</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap" style="padding:24px 0;text-align:center;color:var(--muted)">© 2025 ИП «ТехАренда Мини»</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
